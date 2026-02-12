@@ -1,6 +1,12 @@
 # Društvena aplikacija za recepte
 Full-stack društvena aplikacija razvijena u Next.js okruženju s fokusom na backend logiku, JWT autentifikaciju i sustav preporuka.
 
+## Funkcionalnosti
+- registracija i prijava korisnika (JWT)
+- objava recepata sa slikama
+- komentari i lajkovi
+- sustav preporuka (Jaccard sličnost)
+- globalno pretraživanje
 
 ## Preduvjeti
 - Node.js 18+
