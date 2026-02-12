@@ -1,5 +1,5 @@
 # Društvena aplikacija za recepte
-Full-stack društvena aplikacija razvijena u Next.js (App Router) s MongoDB Atlas bazom podataka i JWT autentifikacijom.
+Full-stack društvena aplikacija razvijena u Next.js okruženju s fokusom na backend logiku, JWT autentifikaciju i sustav preporuka.
 
 
 ## Preduvjeti
